@@ -3,7 +3,7 @@
     polysemy-resume = {
       base = {
         lower = "4.17.2.1";
-        upper = "4.22";
+        upper = "4.23";
       };
       incipit-core = {
         lower = "0.4.1.0";
