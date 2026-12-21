@@ -19,6 +19,56 @@ mkDerivation {
 ;
 }
 ;
+    incipit-core = {
+  meta = {
+    sha256 = "0izgrcc75icfv9hncrcp5dwc40ydjvc3p2xi10n221nkan6wq6hc";
+    url = "https://hackage.haskell.org";
+    ver = "0.7.0.2";
+  };
+  drv = { mkDerivation, base, incipit-base, lib, polysemy }:
+mkDerivation {
+  pname = "incipit-core";
+  version = "0.7.0.2";
+  src = /nix/store/0aanxgvnggn7k9qn0qnwa8gazas9f4sg-source;
+  libraryHaskellDepends = [ base incipit-base polysemy ];
+  homepage = "https://github.com/tek/incipit-core#readme";
+  description = "A Prelude for Polysemy";
+  license = "BSD-2-Clause-Patent";
+}
+;
+}
+;
+    polysemy-plugin = {
+  meta = {
+    sha256 = "178ixfs2awk6h635janfw5qln2fgdm325ggqp866zj5qabm6brd8";
+    url = "https://hackage.haskell.org";
+    ver = "0.4.6.0";
+  };
+  drv = { mkDerivation, base, Cabal, cabal-doctest, containers, doctest
+, ghc, ghc-tcplugins-extra, hspec, hspec-discover
+, inspection-testing, lib, polysemy, should-not-typecheck, syb
+, transformers
+}:
+mkDerivation {
+  pname = "polysemy-plugin";
+  version = "0.4.6.0";
+  src = /nix/store/9ca8bj26j8c16h12lhfg8qqhgzjmhmlz-source;
+  setupHaskellDepends = [ base Cabal cabal-doctest ];
+  libraryHaskellDepends = [
+    base containers ghc ghc-tcplugins-extra polysemy syb transformers
+  ];
+  testHaskellDepends = [
+    base containers doctest ghc hspec hspec-discover inspection-testing
+    polysemy should-not-typecheck syb transformers
+  ];
+  testToolDepends = [ hspec-discover ];
+  homepage = "https://github.com/polysemy-research/polysemy#readme";
+  description = "Disambiguate obvious uses of effects";
+  license = lib.licenses.bsd3;
+}
+;
+}
+;
     polysemy-test = {
   meta = {
     sha256 = "0faajcwslgkjigakimz5sxvcd92p8vdzafway8js8622jmprjqjb";
@@ -49,20 +99,21 @@ mkDerivation {
 ;
     tasty = {
   meta = {
-    sha256 = "0x6khif6n0rzfgkvrbiagg1sj0lwmjfr6qarjnjwmb9ywdk7598b";
+    sha256 = "1h1myhp1g5y6iwzx0m29w5s7vpay9cm3c83jr4g2c4mpjjyqixil";
     url = "https://hackage.haskell.org";
-    ver = "1.5.4";
+    ver = "1.5.5";
   };
   drv = { mkDerivation, ansi-terminal, base, containers, lib
-, optparse-applicative, stm, tagged, transformers, unix
+, optparse-applicative, stm, tagged, terminal-size, transformers
+, unix
 }:
 mkDerivation {
   pname = "tasty";
-  version = "1.5.4";
-  src = /nix/store/mk9c6p551r7vmw9l8cgqrc0k3phszvbi-source;
+  version = "1.5.5";
+  src = /nix/store/gwzfh5abyj417yd1r8zcmdyp7fsam3nh-source;
   libraryHaskellDepends = [
     ansi-terminal base containers optparse-applicative stm tagged
-    transformers unix
+    terminal-size transformers unix
   ];
   homepage = "https://github.com/UnkindPartition/tasty";
   description = "Modern and extensible testing framework";
