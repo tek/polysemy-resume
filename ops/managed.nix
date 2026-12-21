@@ -7,7 +7,7 @@
       };
       incipit-core = {
         lower = "0.4.1.0";
-        upper = "0.7";
+        upper = "0.8";
       };
       polysemy = {
         lower = "1.9.0.0";
@@ -42,12 +42,12 @@
   versions = {
     latest = {
       base = "4.21.0.0";
-      incipit-core = "0.6.1.1";
+      incipit-core = "0.7.0.2";
       polysemy = "1.9.2.0";
-      polysemy-plugin = "0.4.5.3";
+      polysemy-plugin = "0.4.6.0";
       polysemy-test = "0.11.0.1";
       stm = "2.5.3.1";
-      tasty = "1.5.4";
+      tasty = "1.5.5";
       transformers = "0.6.1.2";
     };
     lower = {
@@ -80,14 +80,24 @@
         hash = "152rqpicqpvigjpy4rf1kjlwny1c7ys1r0r123wdjafvv1igflii";
         repo = "hackage.haskell.org";
       };
+      incipit-core = {
+        version = "0.7.0.2";
+        hash = "0izgrcc75icfv9hncrcp5dwc40ydjvc3p2xi10n221nkan6wq6hc";
+        repo = "hackage.haskell.org";
+      };
+      polysemy-plugin = {
+        version = "0.4.6.0";
+        hash = "178ixfs2awk6h635janfw5qln2fgdm325ggqp866zj5qabm6brd8";
+        repo = "hackage.haskell.org";
+      };
       polysemy-test = {
         version = "0.11.0.1";
         hash = "0faajcwslgkjigakimz5sxvcd92p8vdzafway8js8622jmprjqjb";
         repo = "hackage.haskell.org";
       };
       tasty = {
-        version = "1.5.4";
-        hash = "0x6khif6n0rzfgkvrbiagg1sj0lwmjfr6qarjnjwmb9ywdk7598b";
+        version = "1.5.5";
+        hash = "1h1myhp1g5y6iwzx0m29w5s7vpay9cm3c83jr4g2c4mpjjyqixil";
         repo = "hackage.haskell.org";
       };
       tasty-hedgehog = {
